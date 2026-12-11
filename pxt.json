@@ -1,0 +1,82 @@
+{
+    "name": "Terra Uncharted 1.0",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "arcade-tile-util": "github:microsoft/arcade-tile-util#v1.2.0",
+        "Timers": "github:microsoft/arcade-timers#v1.1.0",
+        "pxt-button-combos": "github:jwunderl/pxt-button-combos#v0.0.24",
+        "arcade-mini-menu": "github:riknoll/arcade-mini-menu#v0.0.1",
+        "arcade-background-scroll": "github:microsoft/arcade-background-scroll#v0.1.2",
+        "grafxkid-tiles": "github:riknoll/grafxkid-tiles#v2.0.1",
+        "arcade-shadowcasting": "github:riknoll/arcade-shadowcasting#v0.0.4",
+        "arcade-story": "github:microsoft/arcade-storytelling#v1.0.3",
+        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2",
+        "arcade-character-animations": "github:microsoft/arcade-character-animations#v0.0.2",
+        "Stats": "github:UnsignedArduino/Stats#758e35856bd5565e5d0e25c95cccfac79b7fc168",
+        "Color Fading": "github:jwunderl/pxt-color#v0.2.3",
+        "pxt-lantern": "github:felixtsu/pxt-lantern#v0.2.1",
+        "arcade-sprite-util": "github:jwunderl/arcade-sprite-util#v0.4.1",
+        "arcade-sprite-events": "github:riknoll/arcade-sprite-events#dc93eec8412053ebbd2b8f01cf5b6ae285d28900",
+        "arcade-minimap": "github:microsoft/arcade-minimap#v0.6.1",
+        "arcade-particle-effects": "github:jwunderl/arcade-particle-effects#v0.0.2",
+        "Extra Effects": "github:alexszeto/extra-effects#v3.1.0",
+        "arcade-sprite-data": "github:microsoft/arcade-sprite-data#v0.2.1",
+        "BetterArrays": "github:sargedev/betterarrays#v1.2.1",
+        "browser-events": "*",
+        "pxt-mini-menu-cursor": "github:WoofWoofCodes/pxt-mini-menu-cursor#v1.0.2",
+        "pxt-zoom": "github:kiwiphoenix364/pxt-zoom#v3.0.3",
+        "arcade-tile-scanner": "github:riknoll/arcade-tile-scanner#395e40427d38685820695313bf2be26a8eeda7ad",
+        "tileData": "github:neintoes/arcade-tile-data#def60bbd594e284573ee95d61f033736157977d4",
+        "arcade-text": "github:microsoft/arcade-text#v1.3.0"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "images.g.jres",
+        "images.g.ts",
+        "main.py",
+        "walls.ts",
+        "terrain.ts",
+        "lightfx.ts",
+        "edges.ts",
+        "musicbox.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "v1.12.53",
+        "tag": "v1.12.53",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/68ac01b09ebda8b6baba806d4b60e80553848600",
+        "target": "4.1.34",
+        "pxt": "8.5.63",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "pyprj",
+    "palette": [
+        "#000000",
+        "#FFFFFF",
+        "#D83C3C",
+        "#3D8B37",
+        "#F08A3A",
+        "#FFF609",
+        "#2A9D9F",
+        "#8CD35A",
+        "#5A3528",
+        "#86C9F0",
+        "#7D7889",
+        "#A4839F",
+        "#5C406C",
+        "#E5CDC4",
+        "#91463D",
+        "#000000"
+    ]
+}
